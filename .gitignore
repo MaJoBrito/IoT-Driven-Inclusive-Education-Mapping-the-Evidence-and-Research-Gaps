@@ -1,0 +1,12 @@
+# Archivos de Windows
+desktop.ini
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+~*
+
+# Archivos del sistema
+.DS_Store
